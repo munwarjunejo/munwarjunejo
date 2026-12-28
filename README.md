@@ -1,11 +1,11 @@
 <div align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/munwarjunejo/munwarjunejo/main/banner-white-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/munwarjunejo/munwarjunejo/main/banner-white-light.svg">
-<img alt="Munwar Bux GitHub profile banner" src="https://raw.githubusercontent.com/munwarjunejo/munwarjunejo/main/banner-white-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/munwarjunejo/munwarjunejo/main/banner-typing-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/munwarjunejo/munwarjunejo/main/banner-typing-light.svg">
+<img alt="Munwar Bux GitHub profile banner" src="https://raw.githubusercontent.com/munwarjunejo/munwarjunejo/main/banner-typing-light.svg">
 </picture>
 <br>
-<img src="https://raw.githubusercontent.com/munwarjunejo/munwarjunejo/main/typing-white.svg" alt="BS Information Technology Student, The Sufi Institute of Luari Sharif Badin, Learning Java and C++">
+<img src="https://raw.githubusercontent.com/munwarjunejo/munwarjunejo/main/typing-white2.svg" alt="BS Information Technology Student, The Sufi Institute of Luari Sharif Badin, Learning Java and C++">
 </div>
 
 # Hi, I am Munwar Bux
